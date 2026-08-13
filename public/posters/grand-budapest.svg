@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 600" width="400" height="600">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f472b6"/>
+      <stop offset="100%" stop-color="#6b21a8"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="600" fill="url(#bg)"/>
+  <rect x="16" y="16" width="368" height="568" fill="none" stroke="#fce7f3" stroke-opacity="0.45" stroke-width="2"/>
+  <text x="200" y="64" text-anchor="middle" fill="#fce7f3" fill-opacity="0.85" font-family="Georgia, serif" font-size="13" letter-spacing="7">REELRUSH</text>
+  <text x="200" y="264.2" text-anchor="middle" fill="#fff" font-family="Georgia, 'Times New Roman', serif" font-size="32" font-weight="700" letter-spacing="1.5">THE GRAND</text>
+  <text x="200" y="306.2" text-anchor="middle" fill="#fff" font-family="Georgia, 'Times New Roman', serif" font-size="32" font-weight="700" letter-spacing="1.5">BUDAPEST</text>
+  <text x="200" y="348.2" text-anchor="middle" fill="#fff" font-family="Georgia, 'Times New Roman', serif" font-size="32" font-weight="700" letter-spacing="1.5">HOTEL</text>
+  <text x="200" y="548" text-anchor="middle" fill="#fce7f3" fill-opacity="0.9" font-family="Georgia, serif" font-size="18" letter-spacing="4">2014</text>
+</svg>
